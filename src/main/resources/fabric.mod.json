@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "slimecar",
+  "version": "1.6.2",
+  "name": "粘液车工坊 SlimeCar Workshop",
+  "description": "特殊的粘液块装载汽车零件，用特殊的线组合起来，装上座位、加满油就能开！零依赖，无需 Fabric API。",
+  "authors": [
+    "小辣条团队"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "mixins": [
+    "slimecar.mixins.json",
+    {
+      "config": "slimecar.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "entrypoints": {
+    "main": [
+      "com.kebei.slimecar.SlimeCarMod"
+    ],
+    "client": [
+      "com.kebei.slimecar.SlimeCarClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  },
+  "icon": "assets/slimecar/icon.png",
+  "suggests": {
+    "car": "*"
+  }
+}

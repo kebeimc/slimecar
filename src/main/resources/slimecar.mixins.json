@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.kebei.slimecar.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "PistonHandlerMixin",
+    "ServerPlayNetworkHandlerMixin",
+    "SimpleRegistryAccessor",
+    "OilWorldGenMixin",
+    "PlayerJoinMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
