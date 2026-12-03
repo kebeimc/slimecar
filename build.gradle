@@ -3,7 +3,7 @@ plugins {
 }
 
 version = project.mod_version
-Group = project.maven_group
+group = project.maven_group
 
 base {
     archivesName = project.archives_base_name
