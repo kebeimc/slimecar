@@ -68,4 +68,6 @@ gradle build                    # 需要 JDK 17
 
 ## 开源协议
 
-MIT License，详见 [LICENSE](LICENSE)。
+**GPL-3.0**（GNU General Public License v3.0），详见 [LICENSE](LICENSE)。
+
+衍生作品必须同样以 GPL-3.0 开源并附带源码；保留版权与协议声明即可自由使用、修改、分发（含商用），但不得闭源。

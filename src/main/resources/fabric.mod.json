@@ -8,7 +8,7 @@
     "小辣条团队"
   ],
   "contact": {},
-  "license": "MIT",
+  "license": "GPL-3.0",
   "mixins": [
     "slimecar.mixins.json",
     {
