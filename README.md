@@ -3,6 +3,8 @@
 Fabric 1.20.1 模组，**零依赖版：不需要 Fabric API**，只要 Fabric Loader 就能跑。
 用特殊的粘液块装载汽车零件，用特殊的线组合，装上座位、加满油就能开。
 
+另有 **Minecraft 1.12.2 Forge 移植版**，见下方「1.12.2 Forge 移植版」章节（源码在 `forge-1.12.2/`）。
+
 ## 玩法
 
 1. 工作台合成 **轮胎 x2 / 引擎 / 变速箱 / 特殊的线 x4**（配方见下表）
@@ -51,6 +53,23 @@ slimecar 不依赖任何模组；终极汽车为**可选**搭配——若安装�
 python3 tools/gen_textures.py   # 先生成全部贴图（需 Pillow）——PNG 不入库，脚本可复现
 gradle build                    # 需要 JDK 17
 # 产物：build/libs/slimecar-1.6.2.jar
+```
+
+## 1.12.2 Forge 移植版（0.0.1-A）
+
+`forge-1.12.2/` 目录是 **Minecraft 1.12.2 Forge** 完整移植（Java 8、Forge 14.23.5.2847、ForgeGradle 2.3.10），功能与 Fabric 版一致：
+
+- **无 Mixin**，全部改用 Forge 钩子：黏性覆写 `Block.isStickyBlock`、按键 `TickEvent.ClientTickEvent`、进服发书 `PlayerLoggedInEvent`、世界生成 `IWorldGenerator`、网络 `SimpleNetworkWrapper`、渲染 `RenderingRegistry` + `IRenderFactory`
+- 配方 JSON 的 `type` 必须带域名（`minecraft:crafting_shaped` 等）；自定义“组合车身”配方通过 `assets/slimecar/recipes/_factories.json` 声明 `AssemblyRecipeFactory`——**不能**在 preInit 里用 `CraftingHelper.register`，会被 `loadRecipes` 开头的 `init()` 清空
+- 1.12.2 差异适配：`.lang` 语言文件、`textures/blocks|items` 贴图目录、`part=none` blockstate、指南书 JSON 文本组件、潜行（Shift）下车、石油生成 y ∈ [1,21)
+- 贴图复用 Fabric 版 `tools/gen_textures.py` 生成的 PNG，拷贝到 `textures/blocks/` 与 `textures/items/`（PNG 同样不入库）
+- 已通过服务端冒烟测试：模组加载、实体/方块/物品注册、11 个配方解析、石油世界生成均无错误
+
+```bash
+cd forge-1.12.2
+# 需要 JDK 8（FG2.3 工具链）
+gradle build
+# 产物：build/libs/slimecar-1.12.2-0.0.1-A.jar
 ```
 
 ## 依赖说明
