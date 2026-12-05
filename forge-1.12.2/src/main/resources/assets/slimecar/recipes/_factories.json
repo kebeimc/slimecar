@@ -1,0 +1,5 @@
+{
+  "recipes": {
+    "assembly": "com.kebei.slimecar.recipe.AssemblyRecipeFactory"
+  }
+}

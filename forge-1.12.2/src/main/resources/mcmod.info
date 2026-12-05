@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "slimecar",
+    "name": "SlimeCar Workshop",
+    "description": "Build and drive slime cars: tires, engines, gearboxes assembled into a fuel-powered car. Includes oil deposits, fuel cans and slippery slime roads.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["小辣条团队"],
+    "logoFile": "assets/slimecar/icon.png",
+    "url": "https://github.com/kebeimc/slimecar",
+    "updateUrl": "",
+    "dependencies": []
+  }
+]
