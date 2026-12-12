@@ -62,8 +62,10 @@ public class ClientEvents {
     @SubscribeEvent
     public static void onRegisterModels(ModelRegistryEvent event) {
         for (Item item : ModItems.all()) {
-            ModelLoader.setCustomModelResourceLocation(item, 0,
-                    new ModelResourceLocation(item.getRegistryName(), "inventory"));
+            ModelResourceLocation mrl = new ModelResourceLocation(item.getRegistryName(), "inventory");
+            // 必须 registerItemVariants，否则 #inventory 模型不会被 bake，物品栏里显示紫色 missing 方块
+            ModelLoader.registerItemVariants(item, mrl);
+            ModelLoader.setCustomModelResourceLocation(item, 0, mrl);
         }
     }
 }
