@@ -1,6 +1,6 @@
 {
   "parent": "block/cube_all",
   "textures": {
-    "all": "minecraft:blocks/slime_block"
+    "all": "minecraft:blocks/slime"
   }
 }

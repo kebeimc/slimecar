@@ -30,11 +30,11 @@ public class CarEntityRenderer extends Render<CarEntity> {
     @Override
     public void doRender(CarEntity entity, double x, double y, double z, float entityYaw, float partialTicks) {
         TextureMap map = Minecraft.getMinecraft().getTextureMapBlocks();
-        TextureAtlasSprite slime = sprite(map, "minecraft:blocks/slime_block", "blocks/slime_block");
+        TextureAtlasSprite slime = sprite(map, "minecraft:blocks/slime", "blocks/slime");
         TextureAtlasSprite tire = sprite(map, "minecraft:blocks/coal_block", "blocks/coal_block");
         TextureAtlasSprite glass = sprite(map, "minecraft:blocks/glass", "blocks/glass");
-        TextureAtlasSprite white = sprite(map, "minecraft:blocks/white_concrete", "blocks/white_concrete");
-        TextureAtlasSprite red = sprite(map, "minecraft:blocks/red_concrete", "blocks/red_concrete");
+        TextureAtlasSprite white = sprite(map, "minecraft:blocks/concrete_white", "blocks/concrete_white");
+        TextureAtlasSprite red = sprite(map, "minecraft:blocks/concrete_red", "blocks/concrete_red");
 
         GlStateManager.pushMatrix();
         GlStateManager.disableCull();
