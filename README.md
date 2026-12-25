@@ -64,6 +64,7 @@ gradle build                    # 需要 JDK 17
 - 1.12.2 差异适配：`.lang` 语言文件、`textures/blocks|items` 贴图目录、`part=none` blockstate、指南书 JSON 文本组件、潜行（Shift）下车、石油生成 y ∈ [1,21)
 - 贴图复用 Fabric 版 `tools/gen_textures.py` 生成的 PNG，拷贝到 `textures/blocks/` 与 `textures/items/`（PNG 同样不入库）；特殊粘液块另复制原版 `textures/blocks/slime.png` 为 `special_slime_block.png`（1.12.2 原版没有 `slime_block` 这个名字）
 - **物品模型必须调 `ModelLoader.registerItemVariants`**：只调 `setCustomModelResourceLocation` 的话 `#inventory` 模型不会被 bake，物品栏里会显示紫色 missing 方块（方块放地上却正常，很容易误判）
+- **乘客坐姿高度修正**：`CarEntity.updatePassenger` 高度偏移由 `posY + 1.0` 改为 `posY + 0.3`——原值让角色双脚踩在车顶上方，看起来像“坐在车顶”；修正后人坐进车内、只有上半身露出车身（已在正式环境进游戏实测）
 - 已通过服务端冒烟测试：模组加载、实体/方块/物品注册、11 个配方解析、石油世界生成均无错误
 - 已在 Forge 14.23.5.2860 正式（reobf）环境实测：服务端 `Done`、客户端进世界、物品栏图标、特殊粘液块放置渲染均正常
 
