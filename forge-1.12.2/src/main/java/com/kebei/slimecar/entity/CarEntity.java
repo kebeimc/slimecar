@@ -68,7 +68,9 @@ public class CarEntity extends Entity {
     @Override
     public void updatePassenger(Entity passenger) {
         if (this.getPassengers().contains(passenger)) {
-            passenger.setPosition(this.posX, this.posY + 1.0, this.posZ);
+            // 0.3 = 粘液车身内部地板高度（渲染车身 y 0.25~0.87 世界坐标）。
+            // 原来 +1.0 会让乘客脚踩到车顶上方，看起来"坐在车顶"。
+            passenger.setPosition(this.posX, this.posY + 0.3, this.posZ);
         }
     }
 
