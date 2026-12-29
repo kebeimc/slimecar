@@ -91,7 +91,7 @@ public class CarEntity extends Entity {
         ItemStack held = player.getStackInHand(hand);
         if (held.isOf(ModItems.FUEL_CAN) || held.isOf(ModItems.OIL_BUCKET)) {
             if (!this.getWorld().isClient) {
-                boolean oil = held.getItem() == ModItems.OIL_BUCKET;
+                boolean oil = held.isOf(ModItems.OIL_BUCKET);
                 this.fuel += oil ? FUEL_PER_OIL : FUEL_PER_CAN;
                 if (!player.getAbilities().creativeMode) {
                     held.decrement(1);
