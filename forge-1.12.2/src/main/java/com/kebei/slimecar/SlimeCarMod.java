@@ -9,7 +9,7 @@ import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import net.minecraftforge.fml.common.registry.GameRegistry;
 import net.minecraftforge.fml.relauncher.Side;
 
-@Mod(modid = SlimeCarMod.MODID, name = "SlimeCar Workshop", version = "0.0.1-A")
+@Mod(modid = SlimeCarMod.MODID, name = "SlimeCar Workshop", version = "0.0.2-A")
 public class SlimeCarMod {
     public static final String MODID = "slimecar";
 
