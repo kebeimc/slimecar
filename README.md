@@ -5,7 +5,7 @@ Fabric 1.20.1 模组，**零依赖版：不需要 Fabric API**，只要 Fabric L
 
 另有 **Minecraft 1.12.2 Forge 移植版**，见下方「1.12.2 Forge 移植版」章节（源码在 `forge-1.12.2/`）。
 
-**当前版本：v0.0.2-A**（Fabric 1.20.1 与 Forge 1.12.2 两端统一版本号）。
+**当前版本：v0.0.2-alpha**（Fabric 1.20.1 与 Forge 1.12.2 两端统一版本号）。
 
 ## 玩法
 
@@ -40,7 +40,7 @@ Fabric 1.20.1 模组，**零依赖版：不需要 Fabric API**，只要 Fabric L
 
 > 特殊的粘液块会被活塞推动（`sticky_blocks` 标签），并能粘住相邻方块。可选：终极汽车 1.20.1 只有 Forge/NeoForge 版，与 Fabric 不兼容。
 
-**v0.0.2-A**：只更新版本号——Fabric 主线由 1.6.3、Forge 移植版由 0.0.1-A 统一为 0.0.2-A；功能无改动（含 v1.6.3 的坐姿修复）。
+**v0.0.2-alpha**：版本号统一——Fabric 主线由 1.6.3、Forge 移植版由 0.0.1-A 一起改为 `0.0.2-alpha`（语义化预发布写法，等价于原 `0.0.2-A`）；功能无改动（含 v1.6.3 的坐姿修复）。
 
 **v1.6.3 修复**：乘客高度偏移 +1.0→+0.3，人坐进车内而不是站在车顶（1.12.2 Forge 版同步修复）。
 
@@ -62,10 +62,10 @@ slimecar 不依赖任何模组；终极汽车为**可选**搭配——若安装�
 ```bash
 python3 tools/gen_textures.py   # 先生成全部贴图（需 Pillow）——PNG 不入库，脚本可复现
 gradle build                    # 需要 JDK 17
-# 产物：build/libs/slimecar-0.0.2-A.jar
+# 产物：build/libs/slimecar-0.0.2-alpha.jar
 ```
 
-## 1.12.2 Forge 移植版（0.0.2-A）
+## 1.12.2 Forge 移植版（0.0.2-alpha）
 
 `forge-1.12.2/` 目录是 **Minecraft 1.12.2 Forge** 完整移植（Java 8、Forge 14.23.5.2847、ForgeGradle 2.3.10），功能与 Fabric 版一致：
 
@@ -82,7 +82,7 @@ gradle build                    # 需要 JDK 17
 cd forge-1.12.2
 # 需要 JDK 8（FG2.3 工具链）
 gradle build
-# 产物：build/libs/slimecar-1.12.2-0.0.2-A.jar
+# 产物：build/libs/slimecar-1.12.2-0.0.2-alpha.jar
 ```
 
 ## 依赖说明
