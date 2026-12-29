@@ -10,7 +10,7 @@ buildscript {
 
 apply plugin: 'net.minecraftforge.gradle.forge'
 
-version = '0.0.2-A'
+version = '0.0.2-alpha'
 group = 'com.kebei.slimecar'
 archivesBaseName = 'slimecar-1.12.2'
 
