@@ -23,7 +23,7 @@ import java.util.List;
 
 /**
  * 粘液汽车：由轮胎、引擎、变速箱（装在特殊粘液块里）用特殊的线组合，加装座位后可驾驶，需要燃油。
- * 操作：W/S 油门/倒车，A/D 转向。手持“燃油”或“石油桶”右键加油。
+ * 操作：W/S 油门/倒车，A/D 转向，空格 跳跃。手持“燃油”右键加油。
  */
 public class CarEntity extends Entity {
     public static final int FORWARD = 1;
@@ -76,7 +76,9 @@ public class CarEntity extends Entity {
     @Override
     protected void updatePassengerPosition(Entity passenger, PositionUpdater mover) {
         super.updatePassengerPosition(passenger, mover);
-        mover.accept(passenger, this.getX(), this.getY() + 1.0, this.getZ());
+        // 0.3 = 车身内部地板高度（渲染车身 y 0.25~0.87 世界坐标）。
+        // 原来 +1.0 会让乘客脚踩到车顶上方，看起来"坐在车顶"。
+        mover.accept(passenger, this.getX(), this.getY() + 0.3, this.getZ());
     }
 
     @Override
@@ -89,7 +91,7 @@ public class CarEntity extends Entity {
         ItemStack held = player.getStackInHand(hand);
         if (held.isOf(ModItems.FUEL_CAN) || held.isOf(ModItems.OIL_BUCKET)) {
             if (!this.getWorld().isClient) {
-                boolean oil = held.isOf(ModItems.OIL_BUCKET);
+                boolean oil = held.getItem() == ModItems.OIL_BUCKET;
                 this.fuel += oil ? FUEL_PER_OIL : FUEL_PER_CAN;
                 if (!player.getAbilities().creativeMode) {
                     held.decrement(1);
