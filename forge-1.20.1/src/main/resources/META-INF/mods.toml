@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0"
+issueTrackerURL="https://github.com/kebeimc/slimecar/issues"
+
+[[mods]]
+modId="slimecar"
+version="${version}"
+displayName="粘液车工坊 SlimeCar Workshop"
+authors="小辣条团队"
+description='''特殊的粘液块装载汽车零件，用特殊的线组合起来，装上座位、加满油就能开！'''
+
+[[dependencies.slimecar]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.slimecar]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
