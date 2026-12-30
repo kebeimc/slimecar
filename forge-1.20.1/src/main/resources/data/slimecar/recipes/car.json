@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " W ",
+    "SBS",
+    " W "
+  ],
+  "key": {
+    "W": {
+      "item": "slimecar:special_wire"
+    },
+    "S": {
+      "item": "slimecar:seat"
+    },
+    "B": {
+      "item": "slimecar:car_body"
+    }
+  },
+  "result": {
+    "item": "slimecar:car",
+    "count": 1
+  }
+}
