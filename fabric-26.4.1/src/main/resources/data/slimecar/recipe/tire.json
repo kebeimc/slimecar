@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "W W",
+    " I ",
+    "W W"
+  ],
+  "key": {
+    "W": "minecraft:black_wool",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "count": 2,
+    "id": "slimecar:tire"
+  }
+}

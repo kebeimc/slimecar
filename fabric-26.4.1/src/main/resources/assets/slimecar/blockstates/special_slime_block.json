@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "part=none": {
+      "model": "slimecar:block/special_slime_block"
+    },
+    "part=tire": {
+      "model": "slimecar:block/special_slime_block"
+    },
+    "part=engine": {
+      "model": "slimecar:block/special_slime_block"
+    },
+    "part=gearbox": {
+      "model": "slimecar:block/special_slime_block"
+    }
+  }
+}
