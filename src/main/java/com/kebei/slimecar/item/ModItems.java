@@ -30,9 +30,10 @@ public class ModItems {
     public static final SpecialSlimeBlockItem SPECIAL_SLIME_BLOCK = register("special_slime_block",
             new SpecialSlimeBlockItem(ModBlocks.SPECIAL_SLIME_BLOCK, new Item.Settings()));
 
+    // 创造栏标签：放在第二行（Row.BOTTOM）的 mod 预留槽，避开第一行原版 7 格
     public static final ItemGroup GROUP = Registry.register(Registries.ITEM_GROUP,
             new Identifier(SlimeCarMod.MOD_ID, "main"),
-            ItemGroup.create(ItemGroup.Row.TOP, 7)
+            ItemGroup.create(ItemGroup.Row.BOTTOM, 7)
                     .displayName(Text.translatable("itemGroup.slimecar.main"))
                     .icon(() -> new ItemStack(CAR))
                     .entries((displayContext, entries) -> {
